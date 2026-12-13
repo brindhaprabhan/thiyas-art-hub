@@ -37,8 +37,8 @@ flowchart LR
 | Structure and content | HTML5 | Portfolio sections, artwork cards, navigation and enquiry form |
 | Visual design | CSS3 | Responsive layouts, typography, artwork presentation and mobile menu styling |
 | Interactions | Vanilla JavaScript | Gallery category filters and composing an enquiry email |
-| Static asset | PNG logo in `assets/` | Thiya's supplied brand image |
-| Artwork imagery | Unsplash image URLs | Temporary gallery and decorative samples; replace with Thiya's own work before launch |
+| Static asset | PNG logo in `assets/` | Thiya's Art Hub brand logo |
+| Artwork imagery | Unsplash image URLs | Temporary gallery and decorative samples; replace with Brindha's own work before launch |
 | Hosting | GitHub Pages | Serves the repository's `main` branch root over HTTPS |
 
 ## What happens when someone visits
