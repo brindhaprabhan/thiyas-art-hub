@@ -2,6 +2,8 @@
 
 A responsive static portfolio and enquiry site for Thiya's artwork. It uses plain HTML, CSS and JavaScript—no build step, framework, or payment service.
 
+[Architecture & technology overview](docs/architecture.md)
+
 ## Run locally
 
 Open `index.html` in a browser. The gallery photos are temporary Unsplash sample images; replace them with Thiya's own images before launch.
@@ -17,4 +19,4 @@ Open `index.html` in a browser. The gallery photos are temporary Unsplash sample
 
 In the repository's **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/(root)`, then save. GitHub Pages serves the static site directly from the branch; no GitHub Actions workflow is required.
 
-The site can later be hosted on Vercel, AWS, or another static host without changing its source structure.
+The site can later be hosted on Vercel or AWS without changing its source structure.
