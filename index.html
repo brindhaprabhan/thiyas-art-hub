@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f3ec">
+    <meta
+      name="description"
+      content="Explore drawings, paintings, mandalas, clay creations and Lippan art by Thiya. Enquire about an original or a custom piece."
+    >
+    <title>Thiya's Art Hub — Art made with heart</title>
+    <link rel="icon" href="assets/thiyas-art-hub-logo.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span class="announcement__sparkle" aria-hidden="true">✳</span>
+      Little things, made with a lot of heart. Custom enquiries are open.
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Thiya's Art Hub home">
+        <span class="brand__logo" aria-hidden="true"><img src="assets/thiyas-art-hub-logo.png" alt="" width="58" height="58"></span>
+        <span class="brand__name">Thiya's <span>Art Hub</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span><span></span>
+      </button>
+      <nav class="navigation" id="primary-navigation" aria-label="Main navigation">
+        <a href="#gallery">The gallery</a>
+        <a href="#about">My little corner</a>
+        <a href="#contact">Get in touch</a>
+        <a class="navigation__cta" href="#contact">Enquire about a piece <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero page-width" id="home">
+        <div class="hero__copy">
+          <p class="eyebrow"><span aria-hidden="true"></span> A handmade world by Thiya</p>
+          <h1>Art that makes<br>room for <em>wonder.</em></h1>
+          <p class="hero__intro">
+            A little paint, a little clay, and lots of imagination. Come wander through my colourful collection of things made by hand.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--dark" href="#gallery">Explore the gallery <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#about">A note from Thiya <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero__note">
+            <span class="hero__note-icon" aria-hidden="true">✳</span>
+            <span>Drawn, painted &amp; made<br>with care in every detail.</span>
+          </div>
+        </div>
+        <div class="hero__visual" aria-label="A sample painting from the gallery">
+          <div class="hero__image"></div>
+          <span class="hero__stamp" aria-hidden="true">made<br>by hand</span>
+          <div class="hero__caption">
+            <span class="hero__caption-mark" aria-hidden="true">✳</span>
+            <span><strong>Something lovely</strong><br>is always in the making</span>
+          </div>
+          <span class="hero__vertical" aria-hidden="true">THIYA'S ART HUB · EST. WITH LOVE</span>
+        </div>
+      </section>
+
+      <section class="category-strip" aria-label="Art forms">
+        <div class="category-strip__inner page-width">
+          <span>Made in many mediums</span>
+          <span class="category-strip__dot" aria-hidden="true">✳</span>
+          <span>Drawings</span><span aria-hidden="true">·</span>
+          <span>Paintings</span><span aria-hidden="true">·</span>
+          <span>Mandala</span><span aria-hidden="true">·</span>
+          <span>Clay &amp; Lippan</span>
+        </div>
+      </section>
+
+      <section class="gallery-section page-width" id="gallery">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span aria-hidden="true"></span> A peek at what I make</p>
+            <h2>Little works of <em>heart.</em></h2>
+          </div>
+          <p class="section-heading__aside">Each piece begins with a curious idea<br>and takes its own colourful path.</p>
+        </div>
+        <div class="gallery-toolbar">
+          <p>Browse by kind</p>
+          <div class="filters" role="group" aria-label="Filter artwork by category">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Everything</button>
+            <button class="filter-button" type="button" data-filter="drawing" aria-pressed="false">Drawing &amp; painting</button>
+            <button class="filter-button" type="button" data-filter="mandala" aria-pressed="false">Mandala</button>
+            <button class="filter-button" type="button" data-filter="handmade" aria-pressed="false">Clay &amp; folk art</button>
+          </div>
+        </div>
+        <div class="art-grid" id="art-grid" aria-live="polite"></div>
+        <p class="sample-note">
+          These are sample images for the first version of the site. Your own artwork photos can replace them any time.
+        </p>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="about-section__inner page-width">
+          <div class="about-art" aria-hidden="true">
+            <div class="about-art__photo"></div>
+            <span class="about-art__circle"></span>
+            <span class="about-art__label">A little<br>bit of magic</span>
+          </div>
+          <div class="about-copy">
+            <p class="eyebrow eyebrow--light"><span aria-hidden="true"></span> Hello, I'm Thiya</p>
+            <h2>Welcome to my<br>colourful <em>corner.</em></h2>
+            <p>
+              Thiya's Art Hub is where my love for making things comes to life. From drawings and paintings to clay creations, mandalas and Lippan art, every medium brings a new idea to explore.
+            </p>
+            <p>
+              Take a look around, find something that speaks to you, or tell me what you have in mind. I'd love to make something special together.
+            </p>
+            <a class="button button--light" href="#contact">Let's make something <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section page-width" id="contact">
+        <div class="contact-intro">
+          <p class="eyebrow"><span aria-hidden="true"></span> Have something in mind?</p>
+          <h2>Let's make it<br><em>yours.</em></h2>
+          <p>Interested in a piece or dreaming up something custom? Send me a note and we can talk through the details together.</p>
+          <a class="contact-email" href="mailto:brindha0518@gmail.com">brindha0518@gmail.com <span aria-hidden="true">↗</span></a>
+          <a class="instagram-link" href="https://www.instagram.com/thiyas_art_hub/" target="_blank" rel="noreferrer">
+            <span class="instagram-link__icon" aria-hidden="true">◎</span> Find me on Instagram
+          </a>
+        </div>
+        <form class="enquiry-form" id="enquiry-form">
+          <p class="enquiry-form__title">Send an enquiry</p>
+          <p class="enquiry-form__note">No checkout or payment here—just a friendly first message.</p>
+          <label for="customer-name">Your name</label>
+          <input id="customer-name" name="name" type="text" autocomplete="name" placeholder="How should I address you?" required>
+          <label for="customer-email">Your email</label>
+          <input id="customer-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <label for="enquiry-type">What are you interested in?</label>
+          <select id="enquiry-type" name="interest" required>
+            <option value="" selected disabled>Choose a kind of art</option>
+            <option>Drawing or painting</option>
+            <option>Mandala art</option>
+            <option>Clay work</option>
+            <option>Lippan art</option>
+            <option>A custom idea</option>
+            <option>Something else</option>
+          </select>
+          <label for="enquiry-message">A little about your idea</label>
+          <textarea id="enquiry-message" name="message" rows="3" placeholder="Tell me what caught your eye or what you'd love to create." required></textarea>
+          <button class="button button--dark enquiry-form__submit" type="submit">Write my enquiry <span aria-hidden="true">↗</span></button>
+          <p class="enquiry-form__footnote">This opens your email app with your message ready to send.</p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner page-width">
+        <a class="brand brand--footer" href="#home">
+          <span class="brand__logo" aria-hidden="true"><img src="assets/thiyas-art-hub-logo.png" alt="" width="44" height="44"></span>
+          <span class="brand__name">Thiya's <span>Art Hub</span></span>
+        </a>
+        <p>Made with colour, curiosity &amp; care. <span aria-hidden="true">✳</span></p>
+        <div class="site-footer__links">
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Enquiries</a>
+          <a href="https://www.instagram.com/thiyas_art_hub/" target="_blank" rel="noreferrer">Instagram ↗</a>
+        </div>
+        <small>© <span id="current-year"></span> Thiya's Art Hub</small>
+      </div>
+    </footer>
+  </body>
+</html>
