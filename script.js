@@ -113,7 +113,7 @@ enquiryForm.addEventListener("submit", (event) => {
   const formData = new FormData(enquiryForm);
   const subject = `Art enquiry from ${formData.get("name")}`;
   const message = [
-    `Hello Thiya,`,
+    `Hello Brindha,`,
     ``,
     `My name is ${formData.get("name")}.`,
     `You can reply to me at ${formData.get("email")}.`,
